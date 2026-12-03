@@ -1,5 +1,7 @@
 ---
 import { siteConfig } from "../config";
+
+const headlineWords = siteConfig.headline.split(" ");
 ---
 
 <section class="relative min-h-[92vh] flex items-center pt-24 pb-12 overflow-hidden">
@@ -7,9 +9,14 @@ import { siteConfig } from "../config";
   <div class="orb w-80 h-80 bg-violet-500/15 bottom-10 right-[6%]" style="animation-delay: -4s;"></div>
   <div class="max-w-6xl mx-auto px-4 sm:px-6 w-full relative">
     <p class="section-kicker reveal mb-4">{siteConfig.title}</p>
-    <h1 class="reveal font-display text-4xl sm:text-5xl md:text-6xl lg:text-[4.25rem] leading-[1.05] tracking-tight max-w-4xl">
-      {siteConfig.headline}
+    <h1 class="font-display text-4xl sm:text-5xl md:text-6xl lg:text-[4.25rem] leading-[1.2] tracking-tight max-w-4xl">
+      {headlineWords.map((word, index) => (
+        <span class="stagger-mask">
+          <span class="stagger-word" style={`--i: ${index}`}>{word}</span>
+        </span>
+      ))}
     </h1>
+    <div class="hero-line" aria-hidden="true"></div>
     <p class="reveal mt-5 font-mono text-sm sm:text-base text-white/60">
       {siteConfig.subheadline}
     </p>
@@ -18,7 +25,7 @@ import { siteConfig } from "../config";
     </p>
 
     <div class="reveal mt-8 flex flex-wrap gap-3">
-      <a href="/projects" class="btn-primary">View My Work</a>
+      <a href="/projects" class="btn-primary" data-magnetic>View My Work</a>
       {siteConfig.social.github && (
         <a href={siteConfig.social.github} class="btn-ghost" target="_blank" rel="noopener noreferrer">GitHub</a>
       )}

@@ -15,12 +15,12 @@ import { siteConfig } from "../config";
       </div>
 
       <nav class="grid grid-cols-2 gap-x-10 gap-y-2 text-sm text-white/60">
-        <a href="/" class="hover:text-white">Home</a>
-        <a href="/about" class="hover:text-white">About</a>
-        <a href="/projects" class="hover:text-white">Projects</a>
-        <a href="/case-studies" class="hover:text-white">Case Studies</a>
-        <a href="/lab" class="hover:text-white">AI Lab</a>
-        <a href="/contact" class="hover:text-white">Contact</a>
+        <a href="/" class="link-underline hover:text-white">Home</a>
+        <a href="/about" class="link-underline hover:text-white">About</a>
+        <a href="/projects" class="link-underline hover:text-white">Projects</a>
+        <a href="/case-studies" class="link-underline hover:text-white">Case Studies</a>
+        <a href="/lab" class="link-underline hover:text-white">AI Lab</a>
+        <a href="/contact" class="link-underline hover:text-white">Contact</a>
       </nav>
     </div>
 
@@ -30,15 +30,16 @@ import { siteConfig } from "../config";
       </p>
       <div class="flex gap-5 text-white/50">
         {siteConfig.social.github && (
-          <a href={siteConfig.social.github} target="_blank" rel="noopener noreferrer" class="hover:text-white text-sm">GitHub</a>
+          <a href={siteConfig.social.github} target="_blank" rel="noopener noreferrer" class="link-underline hover:text-white text-sm">GitHub</a>
         )}
         {siteConfig.social.linkedin && (
-          <a href={siteConfig.social.linkedin} target="_blank" rel="noopener noreferrer" class="hover:text-white text-sm">LinkedIn</a>
+          <a href={siteConfig.social.linkedin} target="_blank" rel="noopener noreferrer" class="link-underline hover:text-white text-sm">LinkedIn</a>
         )}
         {siteConfig.social.email && (
-          <a href={`mailto:${siteConfig.social.email}`} class="hover:text-white text-sm">Email</a>
+          <a href={`mailto:${siteConfig.social.email}`} class="link-underline hover:text-white text-sm">Email</a>
         )}
       </div>
     </div>
+    <p class="footer-mark font-display">{siteConfig.shortName}</p>
   </div>
 </footer>
