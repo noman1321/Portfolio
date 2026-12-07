@@ -24,7 +24,7 @@ export const siteConfig = {
   social: {
     email: "ansarinoman1321@gmail.com",
     phone: "+91 81047 13429",
-    linkedin: "https://www.linkedin.com/in/noman-ansari-b4a002454/",
+    linkedin: "https://www.linkedin.com/in/noman1321/",
     twitter: "",
     github: "https://github.com/noman1321",
     resume: "/resume",
